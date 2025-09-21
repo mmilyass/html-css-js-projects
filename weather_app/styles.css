@@ -1,0 +1,116 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    background-color: #c5ca75;
+    padding: 1rem;
+    border-radius: 1rem;
+    width: 20rem;
+    gap: 1rem;
+}
+
+.ccontainer{
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+}
+.search_bar{
+    display: flex;
+    justify-content: space-around;
+    background-color: #a3a5a5;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.city{
+    height: 2rem;
+    width: 12rem;
+    border-radius: 1rem;
+    border: 0;
+    padding-left: 0.5rem;
+    background-color: #ffffff;
+}
+
+#mysubmit{
+    padding: 0;
+    background-color: #a1ffef;
+    border-radius: 1rem;
+    width: 5rem;
+    height: 2.3rem;
+    color: #a3a5a5;
+    transition: all 0.4s ease;
+}
+
+#mysubmit:hover{
+    background-color: #7e9b9b;
+    color: white;
+}
+
+
+.temperature_display{
+    display: flex;
+    flex-direction: column;
+    background-color: #a3a5a5;
+    border-radius: 1rem;
+    padding: 0rem 1rem;
+}
+
+.cityname{
+    font-size: 2rem;
+    margin: 2rem 2rem 0rem 1rem;
+}
+.degree{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: -2rem 0rem ;
+}
+
+.temp{
+    font-size: 4rem;
+}
+
+.img{
+    width: 6rem;
+    height: 6rem;
+}
+
+
+.humidity{
+    display: flex;
+    gap: 8rem;
+    height: 3rem;
+    margin-top: -0.5rem;
+    font-size: 1rem;
+}
+
+.humidity div{
+    display: flex;
+    gap: 0.5rem;
+}
+
+#drop{
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-top: 1rem;
+}
+
+.next_days{
+    display: flex;
+    justify-content: space-around;
+    background-color: #a3a5a5;
+    border-radius: 1rem;
+}
+
+.img2{
+    width: 2.5rem;
+    height: 2.5rem;
+}
